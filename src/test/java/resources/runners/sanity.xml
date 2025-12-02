@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="testsuit" verbose="1">
+
+    <groups>
+        <run>
+            <include name="sanity"></include>
+        </run>
+    </groups>
+    <listeners>
+        <listener class-name="com.tricentis.demowebshop.cutomerlisteners.CustomListners"></listener>
+    </listeners>
+    <test name="Sanity Test">
+        <classes>
+            <class name="com.tricentis.demowebshop.testsuite.ComputerPageTest"></class>
+            <class name="com.tricentis.demowebshop.testsuite.LoginPageTest"></class>
+            <class name="com.tricentis.demowebshop.testsuite.RegisterPageTest"></class>
+        </classes>
+    </test>
+</suite>
